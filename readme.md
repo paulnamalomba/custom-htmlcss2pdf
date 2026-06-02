@@ -1,13 +1,13 @@
 # Enterprise HTML-to-PDF Generation System
 
-A lightweight, modular, and high-performance alternative to LaTeX. This system leverages HTML5 and advanced CSS Paged Media (`@page` rules) to generate production-ready A4 PDF documents with pixel-perfect typography directly from your MacBook Air.
+A lightweight, modular, and high-performance alternative to LaTeX. This system leverages HTML5 and advanced CSS Paged Media (`@page` rules) to generate production-ready A4 PDF documents with pixel-perfect typography directly from a PC.
 
 ## Project Structure
 
-- **`style.css`**: The global styling blueprint. Contains A4 page geometry, Poppins font configuration, running headers/footers (`@page` rules), table matrices, and callout styles.
-- **`cover.html`**: The cover page module. Hard-resets margins and features a placeholder for your cover graphic.
-- **`toc.html`**: Table of contents module featuring CSS flex dot-leaders for professional typesetting.
-- **`section-template.html`**: A reusable chapter/content blueprint demonstrating headings, body copy, matrices, and callouts.
+- **`code/style.css`**: The global styling blueprint. Contains A4 page geometry, Poppins font configuration, running headers/footers (`@page` rules), table matrices, and callout styles.
+- **`code/cover.html`**: The cover page module. Hard-resets margins and features a placeholder for your cover graphic.
+- **`code/toc.html`**: Table of contents module featuring CSS flex dot-leaders for professional typesetting.
+- **`code/section-template.html`**: A reusable chapter/content blueprint demonstrating headings, body copy, matrices, and callouts.
 - **`assets/`**: Directory for images. **Action required:** Place a graphic named `cover-accent.png` in here for the cover page.
 
 ---
