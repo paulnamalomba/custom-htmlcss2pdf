@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Section Template</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Ensure this starts on a new page -->
+  <div class="page-break"></div>
+  
+  <section class="chapter">
+    <h1>2. System Architecture</h1>
+    
+    <p>
+      The proposed architecture adheres to the ComputeMore Africa Tech integration standards. The platform leverages modern cloud-native primitives to ensure zero-downtime deployments and horizontal scalability. High availability is maintaining across all geographic zones, with data residency strictly compliant with regional mandates.
+    </p>
+
+    <h2>2.1 Infrastructure Topology</h2>
+    <p>
+      We have modeled the server grid to accommodate burst traffic during peak financial periods. The load balancing tiers dynamically scale underlying compute instances based on deterministic metrics rather than trailing indicators.
+    </p>
+
+    <!-- Data Callout Block -->
+    <div class="callout avoid-break">
+      <strong>High-Density Compute Note</strong>
+      All underlying nodes utilize minimal container operating systems to reduce hypervisor overhead by 12%. This guarantees faster boot times when handling transient failovers.
+    </div>
+
+    <h2>2.2 Technical Parameter Matrix</h2>
+    <p>
+      The following matrix illustrates the performance specifications of the proposed hardware footprint across primary and secondary data zones.
+    </p>
+
+    <!-- Technical Parameter Matrix -->
+    <table class="avoid-break">
+      <thead>
+        <tr>
+          <th>Tier</th>
+          <th>Component Profile</th>
+          <th>vCPUs</th>
+          <th>Memory Allocation</th>
+          <th>Redundancy Factor</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Edge Load Balancer</td>
+          <td>Nginx Ingress (L7)</td>
+          <td>4</td>
+          <td>8 GB</td>
+          <td>N+1 Active/Active</td>
+        </tr>
+        <tr>
+          <td>Application API</td>
+          <td>App Service (.NET 8)</td>
+          <td>16</td>
+          <td>32 GB</td>
+          <td>N+2 Auto-Scaling</td>
+        </tr>
+        <tr>
+          <td>Cache Cluster</td>
+          <td>Redis 7.2 Core</td>
+          <td>8</td>
+          <td>64 GB</td>
+          <td>Strict Primary/Replica</td>
+        </tr>
+        <tr>
+          <td>Persistence Storage</td>
+          <td>PostgreSQL Cluster 16</td>
+          <td>32</td>
+          <td>128 GB</td>
+          <td>Multi-AZ Sync</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <p>
+      Security protocols are enforced at exactly Layer 4 through strictly configured Virtual Private Cloud (VPC) network boundaries, ensuring absolute isolation between the DMZ and core datastores.
+    </p>
+  </section>
+
+</body>
+</html>
